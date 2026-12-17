@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T21:42:52.220Z",
-  "asOf": "2026-12-10",
+  "updated": "2026-12-17T18:25:22.485Z",
+  "asOf": "2026-12-17",
   "source": "Freddie Mac Primary Mortgage Market Survey and U.S. Treasury, via FRED (Federal Reserve Bank of St. Louis)",
   "note": "National averages for informational use only. Not an offer to lend. Your rate depends on credit, down payment, property and program.",
   "items": [
@@ -9,10 +9,10 @@
       "name": "30-year fixed",
       "sub": "National average, Freddie Mac",
       "period": "week",
-      "rate": 7.23,
-      "prev": 7.21,
-      "change": 0.02,
-      "asOf": "2026-12-10",
+      "rate": 7.15,
+      "prev": 7.23,
+      "change": -0.08,
+      "asOf": "2026-12-17",
       "series": "MORTGAGE30US"
     },
     {
@@ -20,10 +20,10 @@
       "name": "15-year fixed",
       "sub": "National average, Freddie Mac",
       "period": "week",
-      "rate": 6.51,
-      "prev": 6.5,
-      "change": 0.01,
-      "asOf": "2026-12-10",
+      "rate": 6.55,
+      "prev": 6.51,
+      "change": 0.04,
+      "asOf": "2026-12-17",
       "series": "MORTGAGE15US"
     },
     {
