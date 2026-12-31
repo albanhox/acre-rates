@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:31:24.986Z",
+  "updated": "2026-12-31T22:40:56.794Z",
   "asOf": "2026-12-31",
   "source": "Freddie Mac Primary Mortgage Market Survey and U.S. Treasury, via FRED (Federal Reserve Bank of St. Louis)",
   "note": "National averages for informational use only. Not an offer to lend. Your rate depends on credit, down payment, property and program.",
@@ -31,10 +31,10 @@
       "name": "10-year Treasury",
       "sub": "The benchmark mortgage rates follow",
       "period": "day",
-      "rate": 5.07,
-      "prev": 5.04,
-      "change": 0.03,
-      "asOf": "2026-12-29",
+      "rate": 5.06,
+      "prev": 5.07,
+      "change": -0.01,
+      "asOf": "2026-12-30",
       "series": "DGS10"
     }
   ]
